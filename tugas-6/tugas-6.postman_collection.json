@@ -1,0 +1,58 @@
+{
+	"info": {
+		"_postman_id": "5f951bc6-af0c-4197-876c-e8f149b9af27",
+		"name": "tugas-6",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49751771",
+		"_collection_link": "https://hartamonikaputrisinaga51-8546030.postman.co/workspace/Harta-monika-putri-sinaga10's-W~b241baaa-d7f9-4e68-885e-0fd7a84bafa5/collection/49751771-5f951bc6-af0c-4197-876c-e8f149b9af27?action=share&source=collection_link&creator=49751771"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Kopi Hitam\",\r\n  \"price\": 15000\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/items",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"items"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/items",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"items"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
